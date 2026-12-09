@@ -35,7 +35,6 @@ def main():
     with open(OUTPUT_PATH, "w", encoding="utf-8", newline="") as handle:
         handle.write(ENTRY)
     os.chmod(OUTPUT_PATH, 0o644)
-    os.chmod(OUTPUT_DIR, 0o755)
     with open(OUTPUT_PATH, encoding="utf-8", newline="") as handle:
         if handle.read() != ENTRY:
             raise ValueError("written entry does not match ENTRY")
